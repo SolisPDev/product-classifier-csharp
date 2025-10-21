@@ -147,16 +147,16 @@ El sistema genera `clasificacion_log.txt` con:
 ## 🎨 Capturas de Pantalla
 
 ### Menú Principal
-![Menu](screenshots/menu.png)
+![Menu](https://github.com/SolisPDev/product-classifier-csharp/blob/main/menu.jpg)
 
 ### Previsualización
-![Preview](screenshots/preview.png)
+![Preview](https://github.com/SolisPDev/product-classifier-csharp/blob/main/preview.jpg)
 
 ### Clasificación Aplicada
-![Applied](screenshots/applied.png)
+![Applied](https://github.com/SolisPDev/product-classifier-csharp/blob/main/clasifica.jpg)
 
 ### Estadísticas
-![Stats](screenshots/stats.png)
+![Stats](https://github.com/SolisPDev/product-classifier-csharp/blob/main/estadistica.jpg)
 
 ## 💡 Casos de Uso
 
