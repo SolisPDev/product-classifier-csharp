@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProductClassifier")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad08c984bd25de846947d0b0bfad75bc99df1aad")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProductClassifier")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProductClassifier")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

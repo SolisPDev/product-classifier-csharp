@@ -62,3 +62,4 @@ C:\proyectos\ProductClassifier\obj\Debug\net8.0\refint\ProductClassifier.dll
 C:\proyectos\ProductClassifier\obj\Debug\net8.0\ProductClassifier.pdb
 C:\proyectos\ProductClassifier\obj\Debug\net8.0\ProductClassifier.genruntimeconfig.cache
 C:\proyectos\ProductClassifier\obj\Debug\net8.0\ref\ProductClassifier.dll
+C:\proyectos\ProductClassifier\obj\Debug\net8.0\ProductClassifier.sourcelink.json
