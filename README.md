@@ -236,9 +236,9 @@ Este proyecto muestra:
 ## 👨‍💻 Autor
 
 **Tu Nombre**
-- LinkedIn: [tu-perfil](https://linkedin.com/in/tu-perfil)
-- GitHub: [tu-usuario](https://github.com/tu-usuario)
-- Email: tu-email@ejemplo.com
+- LinkedIn: [Antonio Solis Perales](https://linkedin.com/in/antoniosolisp)
+- GitHub: [SolisPDev](https://github.com/SolisPDev)
+- Email: solispantonio@horizondevs.net
 
 ## 📄 Licencia
 
